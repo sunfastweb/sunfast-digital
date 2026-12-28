@@ -118,7 +118,7 @@ export default function Home() {
       {/* Footer with Required Policy Links */}
       <footer className="bg-[#0B1F3A] text-slate-300 py-8 px-4 mt-10">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
-          <p>© {new Date().getFullYear()} Sunfast Digital. All rights reserved.</p>
+          <p>© 2026 Sunfast Digital. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white">Terms &amp; Conditions</Link>
